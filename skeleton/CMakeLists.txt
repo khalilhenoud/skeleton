@@ -4,7 +4,7 @@ project(skeleton VERSION 1.0)
 
 add_library(${PROJECT_NAME} SHARED
         ./source/skeleton_asset.c
-        ./include/animation/internal/module.h
+        ./include/skeleton/internal/module.h
         )
 
 target_link_libraries(${PROJECT_NAME}
