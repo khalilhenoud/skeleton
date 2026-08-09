@@ -178,10 +178,11 @@ skeleton_asset_loader(
 
   {
     skeleton_asset_t **ptr = (skeleton_asset_t **)ptr_addr;
-    skeleton_asset_t *asset_ptr = *ptr;
+    skeleton_asset_t *asset_ptr = NULL;
     binary_stream_t *stream = binary_stream_from_file(
       asset_ref->path.str, allocator);
     *ptr = allocator->mem_alloc(sizeof(skeleton_asset_t));
+    asset_ptr = *ptr;
     skeleton_asset_def(asset_ptr);
     skeleton_asset_deserialize(asset_ptr, allocator, stream);
     binary_stream_cleanup(stream);
