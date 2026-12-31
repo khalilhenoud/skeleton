@@ -24,7 +24,6 @@ extern "C" {
 
 
 ////////////////////////////////////////////////////////////////////////////////
-//| skeleton_asset_t, '*' = skeleton_asset
 //|=============================================================================
 //| OPERATION                   | SUPPORTED
 //|=============================================================================
@@ -86,7 +85,7 @@ void
 skeleton_asset_deserialize(
   void *dst,
   const allocator_t *allocator,
-  binary_stream_t* stream);
+  binary_stream_t *stream);
 
 SKELETON_API
 size_t
